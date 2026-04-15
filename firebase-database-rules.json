@@ -1,0 +1,34 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+    "alerts": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "markers": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "statistics": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "reliefRequests": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "notifications": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "reliefSupplies": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    }
+  }
+}
